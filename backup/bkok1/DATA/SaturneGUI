@@ -1,0 +1,7 @@
+#!/bin/bash
+
+# Ensure the correct command is found:
+export PATH="/home/scratch/mstorti/TO-BACKUP/DATA-CD/saturne-opt/bin":$PATH
+
+# Run command:
+\code_saturne gui $@

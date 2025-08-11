@@ -1,0 +1,10 @@
+meshes
+solid.txt
+vg.h5
+vg.xmf
+*.pvsm
+solid*.txt
+*.h5
+*.xmf
+TMP
+tmp

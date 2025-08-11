@@ -1,0 +1,546 @@
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_meg_initialization.c: In function ‘cs_meg_initialization’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_meg_initialization.c:47:17: warning: unused variable ‘c_id’ [-Wunused-variable]
+   47 |       cs_lnum_t c_id = vz->elt_ids[e_id];
+      |                 ^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_meg_initialization.c:66:17: warning: unused variable ‘c_id’ [-Wunused-variable]
+   66 |       cs_lnum_t c_id = vz->elt_ids[e_id];
+      |                 ^~~~
+In file included from /home/pub/mstorti/petsc-3.2-p7/include/petscis.h:7,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscvec.h:9,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscmat.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscdm.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscpc.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscksp.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscsnes.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscts.h:7,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petsc.h:4,
+                 from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:45,
+                 from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_user_boundary_conditions.cpp:73:
+/home/pub/mstorti/petsc-3.2-p7/include/petscsys.h: In function ‘PetscErrorCode PetscMemcpy(void*, const void*, size_t)’:
+/home/pub/mstorti/petsc-3.2-p7/include/petscsys.h:1805:23: warning: cast from type ‘const void*’ to type ‘char*’ casts away qualifiers [-Wcast-qual]
+ 1805 |     memcpy((char*)(a),(char*)(b),n);
+      |                       ^~~~~~~~~~
+In file included from /home/pub/mstorti/petsc-3.2-p7/include/petscvec.h:494,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscmat.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscdm.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscpc.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscksp.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscsnes.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscts.h:7,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petsc.h:4,
+                 from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:45,
+                 from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_user_boundary_conditions.cpp:73:
+/home/pub/mstorti/petsc-3.2-p7/include/private/vecimpl.h: In function ‘PetscErrorCode VecGetArrayRead(Vec, const PetscScalar**)’:
+/home/pub/mstorti/petsc-3.2-p7/include/private/vecimpl.h:288:34: warning: cast from type ‘const PetscScalar**’ {aka ‘const double**’} to type ‘PetscScalar**’ {aka ‘double**’} casts away qualifiers [-Wcast-qual]
+  288 |     ierr = (*x->ops->getarray)(x,(PetscScalar**)a);CHKERRQ(ierr);
+      |                                  ^~~~~~~~~~~~~~~~
+/home/pub/mstorti/petsc-3.2-p7/include/private/vecimpl.h: In function ‘PetscErrorCode VecRestoreArrayRead(Vec, const PetscScalar**)’:
+/home/pub/mstorti/petsc-3.2-p7/include/private/vecimpl.h:307:38: warning: cast from type ‘const PetscScalar**’ {aka ‘const double**’} to type ‘PetscScalar**’ {aka ‘double**’} casts away qualifiers [-Wcast-qual]
+  307 |     ierr = (*x->ops->restorearray)(x,(PetscScalar**)a);CHKERRQ(ierr);
+      |                                      ^~~~~~~~~~~~~~~~
+In file included from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_user_boundary_conditions.cpp:73:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual double cs_user_funs::user_data_t::lsfun(cs_real_t*, double&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:761:46: warning: unused parameter ‘kfac’ [-Wunused-parameter]
+  761 |     virtual double lsfun(cs_real_t *,double &kfac) { return 0.0; }
+      |                                      ~~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::prtclsys2_t::prtcl_force_by_torque(int, double, cs_user_funs::evd_t&, cs_user_funs::evd_t&, cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1532:48: warning: declaration of ‘masses’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1532 |         evd_t &x,evd_t &v,evd_t &force, evd_t &masses) {}
+      |                                         ~~~~~~~^~~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1509:11: note: shadowed declaration is here
+ 1509 |     evd_t masses;
+      |           ^~~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1532:25: warning: declaration of ‘v’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1532 |         evd_t &x,evd_t &v,evd_t &force, evd_t &masses) {}
+      |                  ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:13: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |             ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1532:16: warning: declaration of ‘x’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1532 |         evd_t &x,evd_t &v,evd_t &force, evd_t &masses) {}
+      |         ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:11: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |           ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1531:53: warning: declaration of ‘time’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1531 |     virtual void prtcl_force_by_torque(int j,double time,
+      |                                              ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1493:22: note: shadowed declaration is here
+ 1493 |     double Dts,alpha,time,delta_scale;
+      |                      ^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1531:44: warning: unused parameter ‘j’ [-Wunused-parameter]
+ 1531 |     virtual void prtcl_force_by_torque(int j,double time,
+      |                                        ~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1531:53: warning: unused parameter ‘time’ [-Wunused-parameter]
+ 1531 |     virtual void prtcl_force_by_torque(int j,double time,
+      |                                              ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1532:16: warning: unused parameter ‘x’ [-Wunused-parameter]
+ 1532 |         evd_t &x,evd_t &v,evd_t &force, evd_t &masses) {}
+      |         ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1532:25: warning: unused parameter ‘v’ [-Wunused-parameter]
+ 1532 |         evd_t &x,evd_t &v,evd_t &force, evd_t &masses) {}
+      |                  ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1532:34: warning: unused parameter ‘force’ [-Wunused-parameter]
+ 1532 |         evd_t &x,evd_t &v,evd_t &force, evd_t &masses) {}
+      |                           ~~~~~~~^~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1532:48: warning: unused parameter ‘masses’ [-Wunused-parameter]
+ 1532 |         evd_t &x,evd_t &v,evd_t &force, evd_t &masses) {}
+      |                                         ~~~~~~~^~~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::prtclsys2_t::substep_pre_hook(double, double, cs_user_funs::evd_t&, cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1543:51: warning: declaration of ‘z’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1543 |                                   evd_t &v,evd_t &z) {}
+      |                                            ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:15: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |               ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1543:42: warning: declaration of ‘v’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1543 |                                   evd_t &v,evd_t &z) {}
+      |                                   ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:13: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |             ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1542:61: warning: declaration of ‘x’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1542 |     virtual void substep_pre_hook(double t,double Dt,evd_t &x,
+      |                                                      ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:11: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |           ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1542:42: warning: unused parameter ‘t’ [-Wunused-parameter]
+ 1542 |     virtual void substep_pre_hook(double t,double Dt,evd_t &x,
+      |                                   ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1542:51: warning: unused parameter ‘Dt’ [-Wunused-parameter]
+ 1542 |     virtual void substep_pre_hook(double t,double Dt,evd_t &x,
+      |                                            ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1542:61: warning: unused parameter ‘x’ [-Wunused-parameter]
+ 1542 |     virtual void substep_pre_hook(double t,double Dt,evd_t &x,
+      |                                                      ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1543:42: warning: unused parameter ‘v’ [-Wunused-parameter]
+ 1543 |                                   evd_t &v,evd_t &z) {}
+      |                                   ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1543:51: warning: unused parameter ‘z’ [-Wunused-parameter]
+ 1543 |                                   evd_t &v,evd_t &z) {}
+      |                                            ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::prtclsys2_t::substep_post_hook(double, double, cs_user_funs::evd_t&, cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1545:52: warning: declaration of ‘z’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1545 |                                    evd_t &v,evd_t &z) {}
+      |                                             ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:15: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |               ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1545:43: warning: declaration of ‘v’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1545 |                                    evd_t &v,evd_t &z) {}
+      |                                    ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:13: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |             ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1544:62: warning: declaration of ‘x’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1544 |     virtual void substep_post_hook(double t,double Dt,evd_t &x,
+      |                                                       ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:11: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |           ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1544:43: warning: unused parameter ‘t’ [-Wunused-parameter]
+ 1544 |     virtual void substep_post_hook(double t,double Dt,evd_t &x,
+      |                                    ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1544:52: warning: unused parameter ‘Dt’ [-Wunused-parameter]
+ 1544 |     virtual void substep_post_hook(double t,double Dt,evd_t &x,
+      |                                             ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1544:62: warning: unused parameter ‘x’ [-Wunused-parameter]
+ 1544 |     virtual void substep_post_hook(double t,double Dt,evd_t &x,
+      |                                                       ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1545:43: warning: unused parameter ‘v’ [-Wunused-parameter]
+ 1545 |                                    evd_t &v,evd_t &z) {}
+      |                                    ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1545:52: warning: unused parameter ‘z’ [-Wunused-parameter]
+ 1545 |                                    evd_t &v,evd_t &z) {}
+      |                                             ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::mech_sys_t::init(Json::Value&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1725:36: warning: unused parameter ‘opts’ [-Wunused-parameter]
+ 1725 |     virtual void init(Json::Value &opts) {};
+      |                       ~~~~~~~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::mech_sys_t::pre_bface_loop(cs_real_t)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1729:43: warning: unused parameter ‘time’ [-Wunused-parameter]
+ 1729 |     virtual void pre_bface_loop(cs_real_t time) { }
+      |                                 ~~~~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::mech_sys_t::pre_node_loop(cs_real_t)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1736:42: warning: unused parameter ‘time’ [-Wunused-parameter]
+ 1736 |     virtual void pre_node_loop(cs_real_t time) { }
+      |                                ~~~~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual double cs_user_funs::mmove_t::stiffness(int, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1821:34: warning: unused parameter ‘elem’ [-Wunused-parameter]
+ 1821 |     virtual double stiffness(int elem,evd_t &xec0) { return 1.0; }
+      |                              ~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1821:46: warning: unused parameter ‘xec0’ [-Wunused-parameter]
+ 1821 |     virtual double stiffness(int elem,evd_t &xec0) { return 1.0; }
+      |                                       ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::mmove_par_t::setbc(int, double)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1891:28: warning: unused parameter ‘step’ [-Wunused-parameter]
+ 1891 |     virtual void setbc(int step,double time) { }
+      |                        ~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1891:40: warning: unused parameter ‘time’ [-Wunused-parameter]
+ 1891 |     virtual void setbc(int step,double time) { }
+      |                                 ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual double cs_user_funs::mmove_par_t::stiffness(int, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1893:34: warning: unused parameter ‘elem’ [-Wunused-parameter]
+ 1893 |     virtual double stiffness(int elem,evd_t &xec0) { return 1.0; }
+      |                              ~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1893:46: warning: unused parameter ‘xec0’ [-Wunused-parameter]
+ 1893 |     virtual double stiffness(int elem,evd_t &xec0) { return 1.0; }
+      |                                       ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::mmove_par_t::pre_mvnode(int, double)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1894:33: warning: unused parameter ‘step’ [-Wunused-parameter]
+ 1894 |     virtual void pre_mvnode(int step,double time) { }
+      |                             ~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1894:45: warning: unused parameter ‘time’ [-Wunused-parameter]
+ 1894 |     virtual void pre_mvnode(int step,double time) { }
+      |                                      ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::mmove_par_t::mvnode(cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1895:42: warning: declaration of ‘dx’ shadows a member of ‘cs_user_funs::mmove_par_t’ [-Wshadow]
+ 1895 |     virtual void mvnode(evd_t &x0,evd_t &dx) { }
+      |                                   ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1883:33: note: shadowed declaration is here
+ 1883 |     Vec x,xprev,xprev2,xref,rhs,dx,xloc;
+      |                                 ^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1895:32: warning: unused parameter ‘x0’ [-Wunused-parameter]
+ 1895 |     virtual void mvnode(evd_t &x0,evd_t &dx) { }
+      |                         ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1895:42: warning: unused parameter ‘dx’ [-Wunused-parameter]
+ 1895 |     virtual void mvnode(evd_t &x0,evd_t &dx) { }
+      |                                   ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::mmove_par_t::post_mvnode(int, double)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1896:34: warning: unused parameter ‘step’ [-Wunused-parameter]
+ 1896 |     virtual void post_mvnode(int step,double time) { }
+      |                              ~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1896:46: warning: unused parameter ‘time’ [-Wunused-parameter]
+ 1896 |     virtual void post_mvnode(int step,double time) { }
+      |                                       ~~~~~~~^~~~
+In file included from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_user_boundary_conditions.cpp:74:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp: In member function ‘virtual void solid_t::init(Json::Value&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:19:34: warning: unused parameter ‘opts’ [-Wunused-parameter]
+   19 |   virtual void init(Json::Value &opts) {}
+      |                     ~~~~~~~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp: In member function ‘virtual void ud_t::prtcl_force_pre(double, cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:117:39: warning: unused parameter ‘ta’ [-Wunused-parameter]
+  117 |   virtual void prtcl_force_pre(double ta,evd_t &xa,evd_t &va) {}
+      |                                ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:117:49: warning: unused parameter ‘xa’ [-Wunused-parameter]
+  117 |   virtual void prtcl_force_pre(double ta,evd_t &xa,evd_t &va) {}
+      |                                          ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:117:59: warning: unused parameter ‘va’ [-Wunused-parameter]
+  117 |   virtual void prtcl_force_pre(double ta,evd_t &xa,evd_t &va) {}
+      |                                                    ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp: In member function ‘virtual void ud_t::prtcl_force(int, double, cs_user_funs::evd_t&, cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:118:32: warning: unused parameter ‘j’ [-Wunused-parameter]
+  118 |   virtual void prtcl_force(int j,double time_,
+      |                            ~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:118:41: warning: unused parameter ‘time_’ [-Wunused-parameter]
+  118 |   virtual void prtcl_force(int j,double time_,
+      |                                  ~~~~~~~^~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:119:35: warning: unused parameter ‘x_’ [-Wunused-parameter]
+  119 |                            evd_t &x_,evd_t &v_,evd_t &force_) {}
+      |                            ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:119:45: warning: unused parameter ‘v_’ [-Wunused-parameter]
+  119 |                            evd_t &x_,evd_t &v_,evd_t &force_) {}
+      |                                      ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:119:55: warning: unused parameter ‘force_’ [-Wunused-parameter]
+  119 |                            evd_t &x_,evd_t &v_,evd_t &force_) {}
+      |                                                ~~~~~~~^~~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp: In member function ‘virtual void ud_buoy_t::rb_force(int, double, cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:190:21: warning: unused parameter ‘jrb’ [-Wunused-parameter]
+  190 |   void rb_force(int jrb,double time,evd_t &force_,
+      |                 ~~~~^~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:190:32: warning: unused parameter ‘time’ [-Wunused-parameter]
+  190 |   void rb_force(int jrb,double time,evd_t &force_,
+      |                         ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:190:44: warning: unused parameter ‘force_’ [-Wunused-parameter]
+  190 |   void rb_force(int jrb,double time,evd_t &force_,
+      |                                     ~~~~~~~^~~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:191:24: warning: unused parameter ‘torque_’ [-Wunused-parameter]
+  191 |                 evd_t &torque_) { }
+      |                 ~~~~~~~^~~~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp: In member function ‘virtual void ud_vehicle_t::rb_force(int, double, cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:217:21: warning: unused parameter ‘jrb’ [-Wunused-parameter]
+  217 |   void rb_force(int jrb,double time,evd_t &force_,
+      |                 ~~~~^~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:217:32: warning: unused parameter ‘time’ [-Wunused-parameter]
+  217 |   void rb_force(int jrb,double time,evd_t &force_,
+      |                         ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:217:44: warning: unused parameter ‘force_’ [-Wunused-parameter]
+  217 |   void rb_force(int jrb,double time,evd_t &force_,
+      |                                     ~~~~~~~^~~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/./userdata.hpp:218:24: warning: unused parameter ‘torque_’ [-Wunused-parameter]
+  218 |                 evd_t &torque_) { }
+      |                 ~~~~~~~^~~~~~~
+In file included from /home/pub/mstorti/petsc-3.2-p7/include/petscis.h:7,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscvec.h:9,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscmat.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscdm.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscpc.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscksp.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscsnes.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscts.h:7,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petsc.h:4,
+                 from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:45,
+                 from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:5,
+                 from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_user_extra_operations.cpp:89:
+/home/pub/mstorti/petsc-3.2-p7/include/petscsys.h: In function ‘PetscErrorCode PetscMemcpy(void*, const void*, size_t)’:
+/home/pub/mstorti/petsc-3.2-p7/include/petscsys.h:1805:23: warning: cast from type ‘const void*’ to type ‘char*’ casts away qualifiers [-Wcast-qual]
+ 1805 |     memcpy((char*)(a),(char*)(b),n);
+      |                       ^~~~~~~~~~
+In file included from /home/pub/mstorti/petsc-3.2-p7/include/petscvec.h:494,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscmat.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscdm.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscpc.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscksp.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscsnes.h:6,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petscts.h:7,
+                 from /home/pub/mstorti/petsc-3.2-p7/include/petsc.h:4,
+                 from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:45,
+                 from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:5,
+                 from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_user_extra_operations.cpp:89:
+/home/pub/mstorti/petsc-3.2-p7/include/private/vecimpl.h: In function ‘PetscErrorCode VecGetArrayRead(Vec, const PetscScalar**)’:
+/home/pub/mstorti/petsc-3.2-p7/include/private/vecimpl.h:288:34: warning: cast from type ‘const PetscScalar**’ {aka ‘const double**’} to type ‘PetscScalar**’ {aka ‘double**’} casts away qualifiers [-Wcast-qual]
+  288 |     ierr = (*x->ops->getarray)(x,(PetscScalar**)a);CHKERRQ(ierr);
+      |                                  ^~~~~~~~~~~~~~~~
+/home/pub/mstorti/petsc-3.2-p7/include/private/vecimpl.h: In function ‘PetscErrorCode VecRestoreArrayRead(Vec, const PetscScalar**)’:
+/home/pub/mstorti/petsc-3.2-p7/include/private/vecimpl.h:307:38: warning: cast from type ‘const PetscScalar**’ {aka ‘const double**’} to type ‘PetscScalar**’ {aka ‘double**’} casts away qualifiers [-Wcast-qual]
+  307 |     ierr = (*x->ops->restorearray)(x,(PetscScalar**)a);CHKERRQ(ierr);
+      |                                      ^~~~~~~~~~~~~~~~
+In file included from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:5,
+                 from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_user_extra_operations.cpp:89:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual double cs_user_funs::user_data_t::lsfun(cs_real_t*, double&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:761:46: warning: unused parameter ‘kfac’ [-Wunused-parameter]
+  761 |     virtual double lsfun(cs_real_t *,double &kfac) { return 0.0; }
+      |                                      ~~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::prtclsys2_t::prtcl_force_by_torque(int, double, cs_user_funs::evd_t&, cs_user_funs::evd_t&, cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1532:48: warning: declaration of ‘masses’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1532 |         evd_t &x,evd_t &v,evd_t &force, evd_t &masses) {}
+      |                                         ~~~~~~~^~~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1509:11: note: shadowed declaration is here
+ 1509 |     evd_t masses;
+      |           ^~~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1532:25: warning: declaration of ‘v’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1532 |         evd_t &x,evd_t &v,evd_t &force, evd_t &masses) {}
+      |                  ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:13: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |             ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1532:16: warning: declaration of ‘x’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1532 |         evd_t &x,evd_t &v,evd_t &force, evd_t &masses) {}
+      |         ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:11: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |           ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1531:53: warning: declaration of ‘time’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1531 |     virtual void prtcl_force_by_torque(int j,double time,
+      |                                              ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1493:22: note: shadowed declaration is here
+ 1493 |     double Dts,alpha,time,delta_scale;
+      |                      ^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1531:44: warning: unused parameter ‘j’ [-Wunused-parameter]
+ 1531 |     virtual void prtcl_force_by_torque(int j,double time,
+      |                                        ~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1531:53: warning: unused parameter ‘time’ [-Wunused-parameter]
+ 1531 |     virtual void prtcl_force_by_torque(int j,double time,
+      |                                              ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1532:16: warning: unused parameter ‘x’ [-Wunused-parameter]
+ 1532 |         evd_t &x,evd_t &v,evd_t &force, evd_t &masses) {}
+      |         ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1532:25: warning: unused parameter ‘v’ [-Wunused-parameter]
+ 1532 |         evd_t &x,evd_t &v,evd_t &force, evd_t &masses) {}
+      |                  ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1532:34: warning: unused parameter ‘force’ [-Wunused-parameter]
+ 1532 |         evd_t &x,evd_t &v,evd_t &force, evd_t &masses) {}
+      |                           ~~~~~~~^~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1532:48: warning: unused parameter ‘masses’ [-Wunused-parameter]
+ 1532 |         evd_t &x,evd_t &v,evd_t &force, evd_t &masses) {}
+      |                                         ~~~~~~~^~~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::prtclsys2_t::substep_pre_hook(double, double, cs_user_funs::evd_t&, cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1543:51: warning: declaration of ‘z’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1543 |                                   evd_t &v,evd_t &z) {}
+      |                                            ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:15: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |               ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1543:42: warning: declaration of ‘v’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1543 |                                   evd_t &v,evd_t &z) {}
+      |                                   ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:13: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |             ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1542:61: warning: declaration of ‘x’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1542 |     virtual void substep_pre_hook(double t,double Dt,evd_t &x,
+      |                                                      ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:11: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |           ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1542:42: warning: unused parameter ‘t’ [-Wunused-parameter]
+ 1542 |     virtual void substep_pre_hook(double t,double Dt,evd_t &x,
+      |                                   ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1542:51: warning: unused parameter ‘Dt’ [-Wunused-parameter]
+ 1542 |     virtual void substep_pre_hook(double t,double Dt,evd_t &x,
+      |                                            ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1542:61: warning: unused parameter ‘x’ [-Wunused-parameter]
+ 1542 |     virtual void substep_pre_hook(double t,double Dt,evd_t &x,
+      |                                                      ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1543:42: warning: unused parameter ‘v’ [-Wunused-parameter]
+ 1543 |                                   evd_t &v,evd_t &z) {}
+      |                                   ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1543:51: warning: unused parameter ‘z’ [-Wunused-parameter]
+ 1543 |                                   evd_t &v,evd_t &z) {}
+      |                                            ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::prtclsys2_t::substep_post_hook(double, double, cs_user_funs::evd_t&, cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1545:52: warning: declaration of ‘z’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1545 |                                    evd_t &v,evd_t &z) {}
+      |                                             ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:15: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |               ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1545:43: warning: declaration of ‘v’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1545 |                                    evd_t &v,evd_t &z) {}
+      |                                    ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:13: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |             ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1544:62: warning: declaration of ‘x’ shadows a member of ‘cs_user_funs::prtclsys2_t’ [-Wshadow]
+ 1544 |     virtual void substep_post_hook(double t,double Dt,evd_t &x,
+      |                                                       ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1486:11: note: shadowed declaration is here
+ 1486 |     evd_t x,v,z;
+      |           ^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1544:43: warning: unused parameter ‘t’ [-Wunused-parameter]
+ 1544 |     virtual void substep_post_hook(double t,double Dt,evd_t &x,
+      |                                    ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1544:52: warning: unused parameter ‘Dt’ [-Wunused-parameter]
+ 1544 |     virtual void substep_post_hook(double t,double Dt,evd_t &x,
+      |                                             ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1544:62: warning: unused parameter ‘x’ [-Wunused-parameter]
+ 1544 |     virtual void substep_post_hook(double t,double Dt,evd_t &x,
+      |                                                       ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1545:43: warning: unused parameter ‘v’ [-Wunused-parameter]
+ 1545 |                                    evd_t &v,evd_t &z) {}
+      |                                    ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1545:52: warning: unused parameter ‘z’ [-Wunused-parameter]
+ 1545 |                                    evd_t &v,evd_t &z) {}
+      |                                             ~~~~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::mech_sys_t::init(Json::Value&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1725:36: warning: unused parameter ‘opts’ [-Wunused-parameter]
+ 1725 |     virtual void init(Json::Value &opts) {};
+      |                       ~~~~~~~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::mech_sys_t::pre_bface_loop(cs_real_t)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1729:43: warning: unused parameter ‘time’ [-Wunused-parameter]
+ 1729 |     virtual void pre_bface_loop(cs_real_t time) { }
+      |                                 ~~~~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::mech_sys_t::pre_node_loop(cs_real_t)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1736:42: warning: unused parameter ‘time’ [-Wunused-parameter]
+ 1736 |     virtual void pre_node_loop(cs_real_t time) { }
+      |                                ~~~~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual double cs_user_funs::mmove_t::stiffness(int, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1821:34: warning: unused parameter ‘elem’ [-Wunused-parameter]
+ 1821 |     virtual double stiffness(int elem,evd_t &xec0) { return 1.0; }
+      |                              ~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1821:46: warning: unused parameter ‘xec0’ [-Wunused-parameter]
+ 1821 |     virtual double stiffness(int elem,evd_t &xec0) { return 1.0; }
+      |                                       ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::mmove_par_t::setbc(int, double)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1891:28: warning: unused parameter ‘step’ [-Wunused-parameter]
+ 1891 |     virtual void setbc(int step,double time) { }
+      |                        ~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1891:40: warning: unused parameter ‘time’ [-Wunused-parameter]
+ 1891 |     virtual void setbc(int step,double time) { }
+      |                                 ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual double cs_user_funs::mmove_par_t::stiffness(int, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1893:34: warning: unused parameter ‘elem’ [-Wunused-parameter]
+ 1893 |     virtual double stiffness(int elem,evd_t &xec0) { return 1.0; }
+      |                              ~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1893:46: warning: unused parameter ‘xec0’ [-Wunused-parameter]
+ 1893 |     virtual double stiffness(int elem,evd_t &xec0) { return 1.0; }
+      |                                       ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::mmove_par_t::pre_mvnode(int, double)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1894:33: warning: unused parameter ‘step’ [-Wunused-parameter]
+ 1894 |     virtual void pre_mvnode(int step,double time) { }
+      |                             ~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1894:45: warning: unused parameter ‘time’ [-Wunused-parameter]
+ 1894 |     virtual void pre_mvnode(int step,double time) { }
+      |                                      ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::mmove_par_t::mvnode(cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1895:42: warning: declaration of ‘dx’ shadows a member of ‘cs_user_funs::mmove_par_t’ [-Wshadow]
+ 1895 |     virtual void mvnode(evd_t &x0,evd_t &dx) { }
+      |                                   ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1883:33: note: shadowed declaration is here
+ 1883 |     Vec x,xprev,xprev2,xref,rhs,dx,xloc;
+      |                                 ^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1895:32: warning: unused parameter ‘x0’ [-Wunused-parameter]
+ 1895 |     virtual void mvnode(evd_t &x0,evd_t &dx) { }
+      |                         ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1895:42: warning: unused parameter ‘dx’ [-Wunused-parameter]
+ 1895 |     virtual void mvnode(evd_t &x0,evd_t &dx) { }
+      |                                   ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp: In member function ‘virtual void cs_user_funs::mmove_par_t::post_mvnode(int, double)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1896:34: warning: unused parameter ‘step’ [-Wunused-parameter]
+ 1896 |     virtual void post_mvnode(int step,double time) { }
+      |                              ~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include/csuserfuns.hpp:1896:46: warning: unused parameter ‘time’ [-Wunused-parameter]
+ 1896 |     virtual void post_mvnode(int step,double time) { }
+      |                                       ~~~~~~~^~~~
+In file included from /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_user_extra_operations.cpp:89:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp: In member function ‘virtual void solid_t::init(Json::Value&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:19:34: warning: unused parameter ‘opts’ [-Wunused-parameter]
+   19 |   virtual void init(Json::Value &opts) {}
+      |                     ~~~~~~~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp: In member function ‘virtual void ud_t::prtcl_force_pre(double, cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:117:39: warning: unused parameter ‘ta’ [-Wunused-parameter]
+  117 |   virtual void prtcl_force_pre(double ta,evd_t &xa,evd_t &va) {}
+      |                                ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:117:49: warning: unused parameter ‘xa’ [-Wunused-parameter]
+  117 |   virtual void prtcl_force_pre(double ta,evd_t &xa,evd_t &va) {}
+      |                                          ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:117:59: warning: unused parameter ‘va’ [-Wunused-parameter]
+  117 |   virtual void prtcl_force_pre(double ta,evd_t &xa,evd_t &va) {}
+      |                                                    ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp: In member function ‘virtual void ud_t::prtcl_force(int, double, cs_user_funs::evd_t&, cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:118:32: warning: unused parameter ‘j’ [-Wunused-parameter]
+  118 |   virtual void prtcl_force(int j,double time_,
+      |                            ~~~~^
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:118:41: warning: unused parameter ‘time_’ [-Wunused-parameter]
+  118 |   virtual void prtcl_force(int j,double time_,
+      |                                  ~~~~~~~^~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:119:35: warning: unused parameter ‘x_’ [-Wunused-parameter]
+  119 |                            evd_t &x_,evd_t &v_,evd_t &force_) {}
+      |                            ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:119:45: warning: unused parameter ‘v_’ [-Wunused-parameter]
+  119 |                            evd_t &x_,evd_t &v_,evd_t &force_) {}
+      |                                      ~~~~~~~^~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:119:55: warning: unused parameter ‘force_’ [-Wunused-parameter]
+  119 |                            evd_t &x_,evd_t &v_,evd_t &force_) {}
+      |                                                ~~~~~~~^~~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp: In member function ‘virtual void ud_buoy_t::rb_force(int, double, cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:190:21: warning: unused parameter ‘jrb’ [-Wunused-parameter]
+  190 |   void rb_force(int jrb,double time,evd_t &force_,
+      |                 ~~~~^~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:190:32: warning: unused parameter ‘time’ [-Wunused-parameter]
+  190 |   void rb_force(int jrb,double time,evd_t &force_,
+      |                         ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:190:44: warning: unused parameter ‘force_’ [-Wunused-parameter]
+  190 |   void rb_force(int jrb,double time,evd_t &force_,
+      |                                     ~~~~~~~^~~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:191:24: warning: unused parameter ‘torque_’ [-Wunused-parameter]
+  191 |                 evd_t &torque_) { }
+      |                 ~~~~~~~^~~~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp: In member function ‘virtual void ud_vehicle_t::rb_force(int, double, cs_user_funs::evd_t&, cs_user_funs::evd_t&)’:
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:217:21: warning: unused parameter ‘jrb’ [-Wunused-parameter]
+  217 |   void rb_force(int jrb,double time,evd_t &force_,
+      |                 ~~~~^~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:217:32: warning: unused parameter ‘time’ [-Wunused-parameter]
+  217 |   void rb_force(int jrb,double time,evd_t &force_,
+      |                         ~~~~~~~^~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:217:44: warning: unused parameter ‘force_’ [-Wunused-parameter]
+  217 |   void rb_force(int jrb,double time,evd_t &force_,
+      |                                     ~~~~~~~^~~~~~
+/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/userdata.hpp:218:24: warning: unused parameter ‘torque_’ [-Wunused-parameter]
+  218 |                 evd_t &torque_) { }
+      |                 ~~~~~~~^~~~~~~
+mpicc -DHAVE_CONFIG_H -I/home/pub/mstorti/saturne-vof/include -I/home/pub/mstorti/saturne-vof/include/code_saturne -I/home/pub/mstorti/salome/Salome-V8_4_0-univ/prerequisites/Cgnslib-331/include -I/home/pub/mstorti/salome/Salome-V8_4_0-univ/tools/Medfichier-331/include -I/home/pub/mstorti/hdf5-1814/include -I/share/apps/easybuild/software/METIS/5.1.0-GCCcore-10.3.0/lib/include -I/share/apps/easybuild/software/OpenMPI/4.1.1-GCC-10.3.0/include -DOMPI_SKIP_MPICXX -D_POSIX_C_SOURCE=200809L -DDEBUG -std=c99 -fms-extensions -funsigned-char -pedantic -W -Wall -Wshadow -Wpointer-arith -Wcast-qual -Wcast-align -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wunused -Wfloat-equal -Wmisleading-indentation -Wduplicated-cond -fdiagnostics-color=auto -O2 -funroll-loops -fopenmp -g -c /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_meg_initialization.c
+mpicxx -I/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include -I/home/pub/mstorti/petscfem-packages/include -I/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../libopt/include -I/home/pub/mstorti/jsoncpp/include -I/home/pub/mstorti/hdf5-1814/include -I/share/apps/easybuild/software/Eigen/3.3.9-GCCcore-10.3.0/include -I/home/pub/mstorti/petsc-3.2-p7/include -I/home/pub/mstorti/petsc-3.2-p7/linux-gnu-O/include -I/home/pub/mstorti/fmtlib/include -I /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src -DHAVE_CONFIG_H -I/home/pub/mstorti/saturne-vof/include -I/home/pub/mstorti/saturne-vof/include/code_saturne -I/home/pub/mstorti/salome/Salome-V8_4_0-univ/prerequisites/Cgnslib-331/include -I/home/pub/mstorti/salome/Salome-V8_4_0-univ/tools/Medfichier-331/include -I/home/pub/mstorti/hdf5-1814/include -I/share/apps/easybuild/software/METIS/5.1.0-GCCcore-10.3.0/lib/include -I/share/apps/easybuild/software/OpenMPI/4.1.1-GCC-10.3.0/include -DOMPI_SKIP_MPICXX -D_POSIX_C_SOURCE=200809L -DDEBUG -W -Wall -Wshadow -Wpointer-arith -Wcast-qual -Wcast-align -Wwrite-strings -Wunused -Wfloat-equal -Wmisleading-indentation -Wduplicated-cond -fdiagnostics-color=auto -O2 -funroll-loops -g -c /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_user_parameters.cpp
+mpicxx -I/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include -I/home/pub/mstorti/petscfem-packages/include -I/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../libopt/include -I/home/pub/mstorti/jsoncpp/include -I/home/pub/mstorti/hdf5-1814/include -I/share/apps/easybuild/software/Eigen/3.3.9-GCCcore-10.3.0/include -I/home/pub/mstorti/petsc-3.2-p7/include -I/home/pub/mstorti/petsc-3.2-p7/linux-gnu-O/include -I/home/pub/mstorti/fmtlib/include -I /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src -DHAVE_CONFIG_H -I/home/pub/mstorti/saturne-vof/include -I/home/pub/mstorti/saturne-vof/include/code_saturne -I/home/pub/mstorti/salome/Salome-V8_4_0-univ/prerequisites/Cgnslib-331/include -I/home/pub/mstorti/salome/Salome-V8_4_0-univ/tools/Medfichier-331/include -I/home/pub/mstorti/hdf5-1814/include -I/share/apps/easybuild/software/METIS/5.1.0-GCCcore-10.3.0/lib/include -I/share/apps/easybuild/software/OpenMPI/4.1.1-GCC-10.3.0/include -DOMPI_SKIP_MPICXX -D_POSIX_C_SOURCE=200809L -DDEBUG -W -Wall -Wshadow -Wpointer-arith -Wcast-qual -Wcast-align -Wwrite-strings -Wunused -Wfloat-equal -Wmisleading-indentation -Wduplicated-cond -fdiagnostics-color=auto -O2 -funroll-loops -g -c /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_user_boundary_conditions.cpp
+mpicxx -I/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../../../userfunsopt/include -I/home/pub/mstorti/petscfem-packages/include -I/home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/DATA/../libopt/include -I/home/pub/mstorti/jsoncpp/include -I/home/pub/mstorti/hdf5-1814/include -I/share/apps/easybuild/software/Eigen/3.3.9-GCCcore-10.3.0/include -I/home/pub/mstorti/petsc-3.2-p7/include -I/home/pub/mstorti/petsc-3.2-p7/linux-gnu-O/include -I/home/pub/mstorti/fmtlib/include -I /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src -DHAVE_CONFIG_H -I/home/pub/mstorti/saturne-vof/include -I/home/pub/mstorti/saturne-vof/include/code_saturne -I/home/pub/mstorti/salome/Salome-V8_4_0-univ/prerequisites/Cgnslib-331/include -I/home/pub/mstorti/salome/Salome-V8_4_0-univ/tools/Medfichier-331/include -I/home/pub/mstorti/hdf5-1814/include -I/share/apps/easybuild/software/METIS/5.1.0-GCCcore-10.3.0/lib/include -I/share/apps/easybuild/software/OpenMPI/4.1.1-GCC-10.3.0/include -DOMPI_SKIP_MPICXX -D_POSIX_C_SOURCE=200809L -DDEBUG -W -Wall -Wshadow -Wpointer-arith -Wcast-qual -Wcast-align -Wwrite-strings -Wunused -Wfloat-equal -Wmisleading-indentation -Wduplicated-cond -fdiagnostics-color=auto -O2 -funroll-loops -g -c /home/finzeo/Programs/petscfem-cases/code-saturne/fsi/GTS_new/RESU/20250807-1237/src/cs_user_extra_operations.cpp

@@ -1,0 +1,23 @@
+diff --git a/code-saturne/fsi/GTS_new/DATA/mkdatav.m b/code-saturne/fsi/GTS_new/DATA/mkdatav.m
+index b671e632e..f47343427 100644
+--- a/code-saturne/fsi/GTS_new/DATA/mkdatav.m
++++ b/code-saturne/fsi/GTS_new/DATA/mkdatav.m
+@@ -236,6 +236,7 @@ nwopts.NitNR = 10;
+ ## the mases and moments are high
+ nwopts.rtolNWT = 1e-5;
+ nwopts.atolNWT = 1e-2;
++nwopts.stop = 0;
+ nwopts.condcheck = 0;
+ 
+ nwopts.LSvrbs = 0;
+@@ -259,6 +260,10 @@ d.linsol_pen_vrbs = 0;
+ ## Number of iterations
+ ## d.linsol_pen_nitmax = 20;
+ d.linsolv = "pen";
++d.linsol_pen_vrbs = 0;
++d.linsol_pen_atol = 1e-08;
++d.linsol_pen_rtol = 1e-08;
++d.linsol_pen_nitmax = 50;
+ 
+ % Datos de fuerzas y torque relevados de paper de Tunay
+ % Uso de https://plotdigitizer.com/app

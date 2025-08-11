@@ -1,0 +1,30 @@
+Cloné con:
+git clone mstorti@172.16.254.78:GIT/petscfem-cases-repo
+Usé clave pública id_ecdsa.pub
+
+Cargar para compilar userfuns:
+module load Eigen/3.3.9-GCCcore-10.3.0
+module load OpenMPI/5.0.7-GCC-14.2.0
+module load Octave
+	Dentro instalé módulos pkg install -forge quaternion y matgeom
+	Hay instrucciones para quaternion en chat con Mario
+	Sobre lo anterior, tuve que bajar un patch para quaternion de acá:
+		https://salsa.debian.org/pkg-octave-team/octave-quaternion/-/blob/1bfd7da57540efca2da9b12b425d0ced27e992df/debian/patches/build-against-octave-6.patch
+	En .octaverc poner addpath("/home/pub/mstorti/OCTAVE/jsonlab");
+	En .octaverc poner addpath("/home/pub/mstorti/OCTAVE/TOOLS");
+Caso a usar: code-saturne/fsi/GTS_new
+En DATA, copié el cs_user_scripts.py de otro caso (por compatibilidad con userfuns)
+	Se cambiaron algunas cosas de domain.compile_libs
+Cambié la forma de apuntar a variable hostname (definido en environment propio de fsi, cargado con ~/Programs/Scripts/fsi.sh)
+Agregué PATHs en ~/Programs/Scripts/fsi.sh
+Comenté función sqwave en udvehicle.cpp (ya estaba definida en userfuns ahora)
+Agregué esto en el DATA/mkdata.m
+	d.do_trace = 0;
+	d.paral = 0;
+	d.comp_jac_LS = 0;
+En el DATA/funcs.m, comenté:
+	#pkg load matgeom
+
+Sigo corriendo con make run desde directorio DATA
+Trabajo en rama finzeo_202508 de GIT
+Si necesito compilar las userfuns, voy a code-saturne/userfuns/ y ejecuto make prog

@@ -1,0 +1,17 @@
+Conflictos merge 2022-06-22
+
+finzeo@urubu DATA]$ git merge fi_20220602
+Auto-fusionando code-saturne/userfuns/prtclsys2.cpp
+CONFLICTO (contenido): Conflicto de fusión en code-saturne/userfuns/prtclsys2.cpp
+Auto-fusionando code-saturne/fsi/embedrot/SRC/utils.cpp
+Auto-fusionando code-saturne/fsi/embedrot/SRC/userdata.hpp
+Auto-fusionando code-saturne/fsi/embedrot/SRC/udvehicle.cpp
+CONFLICTO (contenido): Conflicto de fusión en code-saturne/fsi/embedrot/SRC/udvehicle.cpp
+Auto-fusionando code-saturne/fsi/embedrot/PROC/proc34.m
+CONFLICTO (contenido): Conflicto de fusión en code-saturne/fsi/embedrot/PROC/proc34.m
+Auto-fusionando code-saturne/fsi/embedrot/DATA/mkdatav.m
+CONFLICTO (contenido): Conflicto de fusión en code-saturne/fsi/embedrot/DATA/mkdatav.m
+Auto-fusionando code-saturne/fsi/embedrot/DATA/Makefile
+CONFLICTO (contenido): Conflicto de fusión en code-saturne/fsi/embedrot/DATA/Makefile
+Fusión automática falló; arregle los conflictos y luego realice un commit con el resultado.
+

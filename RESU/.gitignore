@@ -1,0 +1,18 @@
+# Ignorar todo
+*
+
+# No ignorar .gitignore mismo
+!.gitignore
+
+# Desbloquear todas las carpetas para que Git mire dentro
+!*/
+
+# Incluir todos los CSV en cualquier carpeta
+!compile.log
+!*.json
+!*.py
+!*.m
+!*.sh
+!Makefile
+!*.xml
+!summary

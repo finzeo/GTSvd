@@ -1,0 +1,33 @@
+QUEREMOS REPRESENTAR UNA ESFERA POR PARTICULAS
+Si tenemos una esfera de radio R entonces el momento de inercia
+es Ixx=(2/5)*m*R^2. La pregunta es, si queremos representarlo con
+6 partículas donde las debemos poner? Si las ponemos a una distancia
+"a" entonces tenemos que tener
+
+FECUENCIA VARIABLE
+Cuando uno quiere hacer un barrido en frecuencia lo más fácil sería
+hacer
+
+y hacer variar w(t) de manera que vaya de w0 a w1, pero resulta
+que la frecuencia real va a ser
+
+Lo correcto sería hacer
+
+PARA QUE LA BOYA NO SEA ARTICULADA
+
+OJO es una restricción NOLINEAL a menos que la linealicemos... :(
+
+FRECUENCIA NATURAL DE LA BOYA TENIENDO EN CUENTA EL
+MOMENTO DE INERCIA INTRINSECO
+
+Si despreciamos el mom de inercia intrinseco
+
+Si tenemos en cuenta el mom de inercia intrinseco
+
+Como
+
+octave> (2/5)*(0.05/0.21)^2
+ans = 0.022676
+
+Veamos el tema de la restitucion
+

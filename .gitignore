@@ -1,0 +1,70 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Carpetas de configuración del editor
+.vscode/
+.idea/
+*.swp
+
+# Archivos temporales
+*.tmp
+*.log
+*.bak
+
+# Archivos de compilación / binarios
+*.o
+*.so
+*.a
+*.exe
+
+# Datos grandes o temporales
+*.csv
+*.dat
+*.tif
+*.h5
+*.mat
+*.npz
+*.npy
+
+# Archivos generados por LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.nav
+*.snm
+*.vrb
+*.blg
+*.bbl
+*.synctex.gz
+
+# Entornos virtuales (Python)
+venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos de simulación (CFD / CAD)
+*.stl
+*.foam
+*.case
+*.cas
+*.dat
+*.sim
+*.obj
+
+# Multimedia
+videos/
+frames/
+*.mp4
+*.png
+*.jpg
+*.jpeg
+
+# zipped files
+*.zip
+*.rar
+*.tar.xz
+*.tar.gz
