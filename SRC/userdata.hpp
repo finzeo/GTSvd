@@ -254,6 +254,8 @@ public:
   evd_t fy_intpl;
   evd_t mz_intpl;
   evd_t mx_intpl;
+  //  Force and torque constant values
+  double Fya_const, Mza_const, Mxa_const;
   // Number of steps
   //double nsteps_v;
   ud_vehicle_t();

@@ -1,0 +1,13 @@
+REFERENCE
+setupbase.new.xml
+setup0.xml
+slurm-*.out
+pyoptx.json
+csoutput.json
+data.json
+foil.h5
+foil.xmf
+tmp
+setup-??????????*.xml
+setup.xml
+xc.json

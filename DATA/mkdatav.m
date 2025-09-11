@@ -278,6 +278,8 @@ d.mx_intpl=interp1(mx_raw(:,1),mx_raw(:,2),[0:d.Dt:d.nstep*d.Dt]);
 % O sea, Tunay usa en su RHS de la ec de Fuerza Lateral a (Fl(real) - term_Mx)=Fl(grafico), como debe ser de acuerdo a la deduccion de las ecuaciones de movimiento
 % Pero yo en el codigo de embedrot tengo que usar la fuerza lateral real
 % Por lo tanto, yo tengo que tomar Valores_Tunay + term_MX = Fl
-d.fl_intpl=d.fl_intpl+d.mx_intpl*(d.zcg-d.zcr)*d.mass/d.Ixx;
+d.mx_intpl=-d.mx_intpl;
+%d.mx_intpl=d.mx_intpl-d.fl_intpl*(d.zcg-d.zcr);
+d.fl_intpl=d.fl_intpl-d.mx_intpl*(d.zcg-d.zcr)*d.mass/d.Ixx;
 ## Save params to JSON file to be loaded in CS
 savejson("",d,"./data.json");

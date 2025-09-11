@@ -627,14 +627,14 @@ void ud_vehicle_t::rb_force(double time,
   //forces.row(0) += 1.8*fy_act*et; // DA BIEN ASÍ SI TOMO TAL CUAL LAS FUERZAS DE TUNAY
   //forces.row(0) += fy_act*et;
   forces.row(0) += fy_intpl(istep_l)*et;
-  forces.row(0) += mass*psidot*ulat*et;
+  //forces.row(0) += mass*psidot*ulat*et;
   // Fuerza lateral relativamente baja (ángulos pequeños)
   //forces.row(0) += 5e4*regheavis(time,3.5,4.0)*et;
   // Torque (rolido)
   //torques.row(0) += -1e4*regheavis(time,3.5,4.0)*(-eax); // eax POINTS FORWARD!
   double mx_act = mx_intpl(istep_l) + ((time - istep_l*Dt)/(istep_s*Dt-istep_l*Dt))*(mx_intpl(istep_s)-mx_intpl(istep_l)); // Intp lineal
   //torques.row(0) += -mx_act*(-eax);
-  torques.row(0) += -mx_intpl(istep_l)*(-eax);
+  torques.row(0) += mx_intpl(istep_l)*(-eax);
   // Torque (guiñada)
   //torques.row(0)+= 4e2*regheavis(time,3.5,4.0)*ezb;
   double mz_act = mz_intpl(istep_l) + ((time - istep_l*Dt)/(istep_s*Dt-istep_l*Dt))*(mz_intpl(istep_s)-mz_intpl(istep_l)); // Intp lineal
